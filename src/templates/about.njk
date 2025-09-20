@@ -1,0 +1,25 @@
+{% extends "layout.njk" %}
+{% set title = "About - Bootstrap Task" %}
+{% set page = "about" %}
+
+{% block content %}
+<div class="container my-5">
+  <h1 class="text-center mb-4">About Us</h1>
+  <p class="text-center">We create responsive and modern web designs using Bootstrap 5.</p>
+
+  <div class="row mt-4">
+    <div class="col-md-6">
+      <h3>Our Mission</h3>
+      <p>To simplify front-end development with reusable components and creative layouts.</p>
+    </div>
+    <div class="col-md-6">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Web Design</li>
+        <li>Responsive Development</li>
+        <li>UI/UX Improvement</li>
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock %}
